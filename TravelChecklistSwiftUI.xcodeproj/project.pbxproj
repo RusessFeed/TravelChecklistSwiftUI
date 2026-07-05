@@ -1,0 +1,395 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BC4544926792DF28329EDE4 /* TravelChecklistApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8537D8DF28EE712700608751 /* TravelChecklistApp.swift */; };
+		AD52C0661663B5970C6715C1 /* TripStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD2150632BF80630544D82D5 /* TripStore.swift */; };
+		C4F9B8BC059CD4A4BD05C0F7 /* TripStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CE5B4F5E5CCCD53C7AC8F0C /* TripStoreTests.swift */; };
+		F1668F2F6A6FC4CE00FAF6DE /* TripsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E02B88D0EBB4CCEBD511A16 /* TripsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		14CF38CB3E4BB64DF7FE8299 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BDE73253631BB8A0B9667A43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 03756B5B24EE9FEB89785B58;
+			remoteInfo = TravelChecklistSwiftUI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2CE5B4F5E5CCCD53C7AC8F0C /* TripStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripStoreTests.swift; sourceTree = "<group>"; };
+		39DC141D08D16FF111546B9E /* TravelChecklistSwiftUI.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TravelChecklistSwiftUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4E02B88D0EBB4CCEBD511A16 /* TripsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripsView.swift; sourceTree = "<group>"; };
+		8537D8DF28EE712700608751 /* TravelChecklistApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelChecklistApp.swift; sourceTree = "<group>"; };
+		BD2150632BF80630544D82D5 /* TripStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripStore.swift; sourceTree = "<group>"; };
+		E5697B8DC1C8F66FD5A2C4BD /* TravelChecklistSwiftUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TravelChecklistSwiftUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		19F4AC0069C04F100317939D /* TravelChecklistSwiftUITests */ = {
+			isa = PBXGroup;
+			children = (
+				2CE5B4F5E5CCCD53C7AC8F0C /* TripStoreTests.swift */,
+			);
+			path = TravelChecklistSwiftUITests;
+			sourceTree = "<group>";
+		};
+		699C12078C3815C06F9300DF = {
+			isa = PBXGroup;
+			children = (
+				D607A736C724B1F0A32CD70A /* TravelChecklistSwiftUI */,
+				19F4AC0069C04F100317939D /* TravelChecklistSwiftUITests */,
+				924917AA794C5FF57A5AF12F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		924917AA794C5FF57A5AF12F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				39DC141D08D16FF111546B9E /* TravelChecklistSwiftUI.app */,
+				E5697B8DC1C8F66FD5A2C4BD /* TravelChecklistSwiftUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D607A736C724B1F0A32CD70A /* TravelChecklistSwiftUI */ = {
+			isa = PBXGroup;
+			children = (
+				8537D8DF28EE712700608751 /* TravelChecklistApp.swift */,
+				BD2150632BF80630544D82D5 /* TripStore.swift */,
+				4E02B88D0EBB4CCEBD511A16 /* TripsView.swift */,
+			);
+			path = TravelChecklistSwiftUI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		03756B5B24EE9FEB89785B58 /* TravelChecklistSwiftUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 272D81FE502E7C36AC0B0C84 /* Build configuration list for PBXNativeTarget "TravelChecklistSwiftUI" */;
+			buildPhases = (
+				353A216881271630A50D96F7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TravelChecklistSwiftUI;
+			packageProductDependencies = (
+			);
+			productName = TravelChecklistSwiftUI;
+			productReference = 39DC141D08D16FF111546B9E /* TravelChecklistSwiftUI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B3F255121E6B0A20A7420561 /* TravelChecklistSwiftUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9E313CA3634D42D1C75AECC3 /* Build configuration list for PBXNativeTarget "TravelChecklistSwiftUITests" */;
+			buildPhases = (
+				F20343088D3B25B360409986 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B6218B6DC2E16BA404F00F13 /* PBXTargetDependency */,
+			);
+			name = TravelChecklistSwiftUITests;
+			packageProductDependencies = (
+			);
+			productName = TravelChecklistSwiftUITests;
+			productReference = E5697B8DC1C8F66FD5A2C4BD /* TravelChecklistSwiftUITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BDE73253631BB8A0B9667A43 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = AE6D56E64D32E9E7206FC21B /* Build configuration list for PBXProject "TravelChecklistSwiftUI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 699C12078C3815C06F9300DF;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 924917AA794C5FF57A5AF12F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				03756B5B24EE9FEB89785B58 /* TravelChecklistSwiftUI */,
+				B3F255121E6B0A20A7420561 /* TravelChecklistSwiftUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		353A216881271630A50D96F7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0BC4544926792DF28329EDE4 /* TravelChecklistApp.swift in Sources */,
+				AD52C0661663B5970C6715C1 /* TripStore.swift in Sources */,
+				F1668F2F6A6FC4CE00FAF6DE /* TripsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F20343088D3B25B360409986 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4F9B8BC059CD4A4BD05C0F7 /* TripStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B6218B6DC2E16BA404F00F13 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 03756B5B24EE9FEB89785B58 /* TravelChecklistSwiftUI */;
+			targetProxy = 14CF38CB3E4BB64DF7FE8299 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		26DB3E645D8119221ED83255 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rusessfeed.TravelChecklistSwiftUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TravelChecklistSwiftUI.app/TravelChecklistSwiftUI";
+			};
+			name = Release;
+		};
+		431554DF6EC318A0022F2EB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6C3E1F3ED5A0E2C008E9290A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		88A0078D7F1E87DD192EF614 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rusessfeed.TravelChecklistSwiftUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TravelChecklistSwiftUI.app/TravelChecklistSwiftUI";
+			};
+			name = Debug;
+		};
+		A266588C060CDA620C7C9E57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rusessfeed.TravelChecklistSwiftUI;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B79EE4045A1455B107149A1F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rusessfeed.TravelChecklistSwiftUI;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		272D81FE502E7C36AC0B0C84 /* Build configuration list for PBXNativeTarget "TravelChecklistSwiftUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B79EE4045A1455B107149A1F /* Debug */,
+				A266588C060CDA620C7C9E57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9E313CA3634D42D1C75AECC3 /* Build configuration list for PBXNativeTarget "TravelChecklistSwiftUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88A0078D7F1E87DD192EF614 /* Debug */,
+				26DB3E645D8119221ED83255 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AE6D56E64D32E9E7206FC21B /* Build configuration list for PBXProject "TravelChecklistSwiftUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C3E1F3ED5A0E2C008E9290A /* Debug */,
+				431554DF6EC318A0022F2EB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BDE73253631BB8A0B9667A43 /* Project object */;
+}
